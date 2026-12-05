@@ -1,0 +1,22 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Node.js build output and dependencies
+node_modules/
+**/node_modules/
+dist/
+coverage/
+npm-debug.log*
+
+# Local tooling state
+.slingshot/
+.agent/
+.vscode/
+.DS_Store
+
+# Local container data
+ollama-data/
+postgres-data/
+redis-data/

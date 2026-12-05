@@ -1,0 +1,19 @@
+Product Launch Brief – Sample Document
+
+Document Reference: DOC-1001
+Status: Draft for internal review
+
+Objective:
+Prepare a small online launch for the new Acorn note-taking app. The launch should explain the main benefit in plain language and help early users find the getting-started guide.
+
+Audience:
+The first audience is people who want a simple place to collect meeting notes, personal reminders and project ideas. The copy should be welcoming to new users and avoid technical jargon.
+
+Launch Checklist:
+The product page needs a short headline, a concise feature list, a link to the getting-started guide and a contact address for support. The support team should review the final copy before publication.
+
+Success Measures:
+After launch, the team will review page visits, guide clicks and voluntary sign-ups. These measures are intended to show whether visitors understand the product and find the next step.
+
+Important Notice:
+This fictional brief is included only to demonstrate document extraction, chunking and asynchronous summarization. It is not a real customer or company record.
